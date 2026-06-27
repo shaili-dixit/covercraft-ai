@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fb;
+  color: #222;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 70px 40px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: flex-start;
+}
+
+.left-panel,
+.right-panel {
+  width: 100%;
+}
+
+.left-panel {
+  animation: slideLeft 0.7s ease;
+}
+
+.right-panel {
+  animation: slideRight 0.7s ease;
+}
+
+/* Card Style */
+
+.card {
+  background: white;
+  border-radius: 22px;
+  padding: 35px;
+  box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 20px 45px rgba(0,0,0,.12);
+}
+
+/* Section Heading */
+
+.section-title{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:25px;
+  font-size:28px;
+  font-weight:700;
+  color:#1d3557;
+}
+
+/* Animations */
+
+@keyframes slideLeft{
+
+from{
+opacity:0;
+transform:translateX(-40px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+@keyframes slideRight{
+
+from{
+opacity:0;
+transform:translateX(40px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+.main-container{
+padding:60px 25px;
+}
+
+.content-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.main-container{
+padding:40px 18px;
+}
+
+.card{
+
+padding:25px;
+
+}
+
+.section-title{
+
+font-size:24px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.main-container{
+
+padding:30px 14px;
+
+}
+
+.card{
+
+padding:20px;
+
+}
+
+}

@@ -1,0 +1,118 @@
+.form-card{
+
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group{
+
+    display:flex;
+    flex-direction:column;
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#1f2937;
+
+}
+
+.input-group svg{
+
+    color:#2563eb;
+
+}
+
+.input-group input,
+
+.input-group textarea{
+
+    padding:15px 18px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+    background:#fafafa;
+
+}
+
+.input-group input:focus,
+
+.input-group textarea:focus{
+
+    border-color:#2563eb;
+
+    background:white;
+
+    outline:none;
+
+    box-shadow:
+    0 0 0 4px rgba(37,99,235,.12);
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+.generate-btn{
+
+    margin-top:12px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.generate-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 15px 30px rgba(37,99,235,.30);
+
+}
+
+.generate-btn:active{
+
+    transform:scale(.98);
+
+}
